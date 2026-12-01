@@ -1,5 +1,7 @@
 # Я вообще-то молодец
 
+Опубликованный сайт: https://luginovaevgenia-boop.github.io/ya-voobsche-to-molodets/
+
 Мобильное статическое приложение Комитета по борьбе с обесцениванием. React 19 + TypeScript + Vite. Автор: Евгения Лугинова, [@evgeniya_luginova](https://www.instagram.com/evgeniya_luginova/).
 
 ## Запуск
