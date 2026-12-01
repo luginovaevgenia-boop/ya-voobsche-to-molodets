@@ -42,7 +42,7 @@ User update: all website interface text uses a simple sans-serif (Arial / Helvet
 
 ## Layout
 
-Document scrolling; no viewport lock. A 560px reception form; two-column result above 760px and a single column below. Award canvas always uses 9:16, internally 1080×1920. Controls are outside the canvas.
+Document scrolling; no viewport lock. Symmetric scrollbar gutters keep the content centered in the viewport. A 560px reception form; two-column result above 760px and a single column below. Award canvas always uses 9:16, internally 1080×1920. Controls are outside the canvas.
 
 ## Elevation & Depth
 
