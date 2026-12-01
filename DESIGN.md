@@ -9,13 +9,13 @@ colors:
   certificateName: "#962b38"
 typography:
   interface:
-    fontFamily: "Arial, Helvetica, sans-serif"
+    fontFamily: "Manrope, InterfaceFallback, Arial, sans-serif"
   serif:
     fontFamily: "Committee, Georgia, serif"
   name:
     fontFamily: "Calligraphy, Committee, serif"
   utility:
-    fontFamily: "Arial, sans-serif"
+    fontFamily: "Manrope, InterfaceFallback, Arial, sans-serif"
 rounded:
   DEFAULT: "0px"
 spacing:
@@ -38,7 +38,7 @@ Runtime owner: src/style.module.css :root variables. Paper, ink, burgundy and li
 
 Self-hosted DejaVu Serif (Committee) supports all required Sakha letters. Great Vibes provides calligraphy; CommitteeScript (DejaVu Serif Italic) supplies glyph fallback. No external font service. Certificate names and text are measured using the actual loaded fonts before rendering.
 
-User update: all website interface text uses a simple sans-serif (Arial / Helvetica), including headings and forms. Certificate typography remains ceremonial. Recipient names use the same deep red-burgundy #962b38 in all five designs, independently of each template's body ink. The renderer owns this name color so preview, PNG and JPEG match.
+User update: all website interface text uses self-hosted Manrope, matching the user’s Manrope / Muller references, including headings, utility copy and forms. Use weight 400 for body text and 650 for main headings. A small DejaVu Sans subset supplies the four Sakha glyphs missing in Manrope (Ҕ, ҕ, Ҥ, ҥ) and the external-link arrow. Certificate typography remains ceremonial. Recipient names use the same deep red-burgundy #962b38 in all five designs, independently of each template's body ink. The renderer owns this name color so preview, PNG and JPEG match.
 
 ## Layout
 
