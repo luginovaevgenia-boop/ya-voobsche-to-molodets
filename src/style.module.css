@@ -6,7 +6,7 @@
   font-display: swap;
 }
 :root {
-  font-family: Committee, Georgia, serif;
+  font-family: Arial, Helvetica, Committee, sans-serif;
   color: #302a25;
   background: #f6f0e5;
   --paper: #f6f0e5;
@@ -128,6 +128,7 @@ h1 {
 }
 h1 em {
   font-weight: 400;
+  font-style: normal;
   color: var(--burgundy);
 }
 .period {
@@ -397,7 +398,7 @@ footer a:hover {
   }
   h1 {
     letter-spacing: -2px;
-    font-size: clamp(44px, 16.8vw, 66px);
+    font-size: clamp(38px, 13.5vw, 60px);
   }
   .quote {
     font-size: 14px;

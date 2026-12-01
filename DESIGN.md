@@ -6,7 +6,10 @@ colors:
   burgundy: "#782d3c"
   line: "#c6b9a5"
   muted: "#706456"
+  certificateName: "#962b38"
 typography:
+  interface:
+    fontFamily: "Arial, Helvetica, sans-serif"
   serif:
     fontFamily: "Committee, Georgia, serif"
   name:
@@ -34,6 +37,8 @@ Runtime owner: src/style.module.css :root variables. Paper, ink, burgundy and li
 ## Typography
 
 Self-hosted DejaVu Serif (Committee) supports all required Sakha letters. Great Vibes provides calligraphy; CommitteeScript (DejaVu Serif Italic) supplies glyph fallback. No external font service. Certificate names and text are measured using the actual loaded fonts before rendering.
+
+User update: all website interface text uses a simple sans-serif (Arial / Helvetica), including headings and forms. Certificate typography remains ceremonial. Recipient names use the same deep red-burgundy #962b38 in all five designs, independently of each template's body ink. The renderer owns this name color so preview, PNG and JPEG match.
 
 ## Layout
 

@@ -1,4 +1,5 @@
 import type { CertificateTemplate } from "../data/templates";
+const NAME_INK = "#962b38";
 const images = new Map<string, Promise<HTMLImageElement>>();
 export function loadImage(url: string): Promise<HTMLImageElement> {
   let p = images.get(url);
@@ -126,7 +127,7 @@ export async function renderCertificate(
   ctx.save();
   ctx.scale(1.5, 1.5);
   ctx.drawImage(img, 0, 0, 720, 1280);
-  ctx.fillStyle = template.ink;
+  ctx.fillStyle = NAME_INK;
   const nameLayout = drawText(ctx, name, {
     y: template.nameY,
     height: template.nameH,
@@ -135,6 +136,7 @@ export async function renderCertificate(
     minSize: 23,
     family: "Calligraphy, CommitteeScript",
   });
+  ctx.fillStyle = template.ink;
   const textLayout = drawText(ctx, text, {
     y: template.textY,
     height: template.textH,
